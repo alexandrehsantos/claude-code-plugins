@@ -1,0 +1,14 @@
+{
+  "name": "alexandrehsantos-plugins",
+  "owner": {
+    "name": "alexandrehsantos"
+  },
+  "plugins": [
+    {
+      "name": "ecs-cicd",
+      "description": "GitLab CI/CD + AWS ECS pipeline engineering, troubleshooting, and deploy review for Fargate workloads",
+      "source": "./plugins/devops/ecs-cicd",
+      "categories": ["devops", "ci-cd", "aws"]
+    }
+  ]
+}

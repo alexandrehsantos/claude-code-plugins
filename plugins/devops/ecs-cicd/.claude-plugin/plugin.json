@@ -1,0 +1,8 @@
+{
+  "name": "ecs-cicd",
+  "version": "1.0.0",
+  "description": "GitLab CI/CD + AWS ECS pipeline engineering, troubleshooting, and deploy review for Fargate workloads",
+  "author": {
+    "name": "alexandrehsantos"
+  }
+}
